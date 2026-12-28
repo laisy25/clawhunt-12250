@@ -1,0 +1,7 @@
+# Keep text assets byte-stable (LF) across platforms; images are binary.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary

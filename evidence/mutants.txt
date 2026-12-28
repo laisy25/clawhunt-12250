@@ -1,0 +1,17 @@
+﻿baseline checks
+  baseline pass: Q2 · bar y-mapping wrong
+  baseline pass: Q3 · one series missing
+  baseline pass: Q4 · share normalization wrong
+  baseline pass: V4/Q6 · view transition removed
+  baseline pass: F5 · reduced motion ignored
+  baseline pass: F7 · data table has only one year
+
+mutants
+  CAUGHT  Q2 · bar y-mapping wrong: draw bars at 0.9x the value while keeping data-value untouched (AssertionError)
+  CAUGHT  Q3 · one series missing: draw only the first three guilds in the line view (AssertionError)
+  CAUGHT  Q4 · share normalization wrong: multiply shares by 50 instead of 100 (AssertionError)
+  CAUGHT  V4/Q6 · view transition removed: set --view-ms to 0ms (AssertionError)
+  CAUGHT  F5 · reduced motion ignored: make isReduced() always false (AssertionError)
+  CAUGHT  F7 · data table has only one year: build only 2023 rows (AssertionError)
+
+mutants caught: 6/6

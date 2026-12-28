@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "task": "苔湾湿地候鸟月报",
+    "version": "1.0",
+    "note": "全部为虚构设计输入；颜色与运动参数是验收口径的一部分。"
+  },
+  "colors": {
+    "paper": "#F6F1E6",
+    "paperRaised": "#FBF8F0",
+    "ink": "#1E2B25",
+    "muted": "#5D6A62",
+    "grid": "#D9D1C2",
+    "focus": "#125C9C",
+    "series": {
+      "waders": {
+        "label": "涉禽",
+        "en": "Waders",
+        "hex": "#B4452A"
+      },
+      "waterfowl": {
+        "label": "游禽",
+        "en": "Waterfowl",
+        "hex": "#226A73"
+      },
+      "songbirds": {
+        "label": "鸣禽",
+        "en": "Songbirds",
+        "hex": "#7A5B1E"
+      },
+      "raptors": {
+        "label": "猛禽",
+        "en": "Raptors",
+        "hex": "#5A437A"
+      }
+    }
+  },
+  "fonts": {
+    "display": "\"Iowan Old Style\", \"Palatino Linotype\", \"Noto Serif SC\", \"Songti SC\", SimSun, serif",
+    "body": "\"Avenir Next\", \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif",
+    "mono": "\"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace"
+  },
+  "type": {
+    "h1": {
+      "font": "display",
+      "size": "clamp(3.1rem, 7vw, 5.6rem)",
+      "weight": 500,
+      "lineHeight": 0.98,
+      "letterSpacing": "-0.035em"
+    },
+    "h2": {
+      "font": "display",
+      "size": "clamp(1.35rem, 2.4vw, 1.8rem)",
+      "weight": 500,
+      "lineHeight": 1.15
+    },
+    "body": {
+      "font": "body",
+      "size": "0.95rem",
+      "lineHeight": 1.65
+    },
+    "small": {
+      "font": "body",
+      "size": "0.75rem",
+      "lineHeight": 1.45
+    }
+  },
+  "layout": {
+    "maxWidth": 1120,
+    "pagePaddingDesktop": 32,
+    "pagePaddingMobile": 20,
+    "mobileBreakpoint": 680,
+    "chartMinHeight": 430,
+    "chartMaxHeight": 580,
+    "chartAspect": 0.58,
+    "radii": {
+      "card": 6,
+      "control": 3
+    }
+  },
+  "motion": {
+    "viewMs": 720,
+    "yearMs": 480,
+    "tooltipMs": 120,
+    "settleMs": 900,
+    "easing": "cubic-bezier(0.22, 0.61, 0.36, 1)",
+    "note": "prefers-reduced-motion: reduce 下全部直接到终态；连续点击以最后一次为准。"
+  },
+  "axes": {
+    "count": {
+      "min": 0,
+      "max": 3000,
+      "step": 500,
+      "unit": "只",
+      "label": "记录数（只）"
+    },
+    "share": {
+      "min": 0,
+      "max": 100,
+      "step": 25,
+      "unit": "%",
+      "label": "占比（%）"
+    }
+  },
+  "seriesOrder": [
+    "waders",
+    "waterfowl",
+    "songbirds",
+    "raptors"
+  ]
+}

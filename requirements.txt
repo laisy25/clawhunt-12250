@@ -1,0 +1,3 @@
+# 苔湾湿地 task 12250 · optional verification tools (not needed by the reference page)
+pytest==9.2.0
+playwright==1.62.0

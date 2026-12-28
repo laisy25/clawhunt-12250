@@ -1,0 +1,6 @@
+# 苔湾湿地 task 12250 · local verification scratch
+__pycache__/
+*.pyc
+.pytest_cache/
+research/
+_crosscheck/

@@ -1,0 +1,4 @@
+﻿copied reference to a temporary directory
+file: PASS  requests=4  console_errors=0
+http: PASS  requests=4  console_errors=0
+CLEAN RUN PASS

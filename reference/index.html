@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>候鸟的四季 · 苔湾湿地月度观测</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#chartShell">跳到图表</a>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-main">
+        <p class="eyebrow">苔湾湿地 · 年度观测</p>
+        <h1>候鸟的四季</h1>
+      </div>
+      <div class="masthead-side">
+        <p class="badge"><span aria-hidden="true">●</span> 虚构数据</p>
+        <p class="lede">一份 2023–2024 的月度观测：四个类群，三种看法。柱看数量，线看变化，构成看比例。</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="chart-card" aria-label="苔湾湿地候鸟月报">
+        <div class="control-row">
+          <div class="control-group" role="group" aria-label="图表类型">
+            <button type="button" class="segment" data-view="bars" aria-pressed="true">柱状</button>
+            <button type="button" class="segment" data-view="lines" aria-pressed="false">折线</button>
+            <button type="button" class="segment" data-view="share" aria-pressed="false">构成</button>
+          </div>
+          <div class="control-group" role="group" aria-label="年份">
+            <button type="button" class="segment year" data-year="2023" aria-pressed="false">2023</button>
+            <button type="button" class="segment year" data-year="2024" aria-pressed="true">2024</button>
+          </div>
+          <p class="control-hint" id="chartInstructions">悬停或点按月份；聚焦后 ← → 逐月，Esc 收起。</p>
+        </div>
+
+        <div class="chart-head">
+          <div>
+            <h2 id="chartTitle">2024 年 · 月度记录</h2>
+            <p class="chart-subtitle" id="chartSubtitle">四类群的月度记录数；合计与占比见读数。</p>
+          </div>
+          <ul class="legend" id="legend" aria-label="类群图例"></ul>
+        </div>
+
+        <div class="chart-shell" id="chartShell" tabindex="0" role="group" aria-labelledby="chartTitle" aria-describedby="chartInstructions">
+          <svg id="chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+            <g id="gridAbsolute" class="grid-group" aria-hidden="true"></g>
+            <g id="gridShare" class="grid-group" aria-hidden="true"></g>
+            <g id="axisLabelsAbsolute" class="axis-labels" aria-hidden="true"></g>
+            <g id="axisLabelsShare" class="axis-labels" aria-hidden="true"></g>
+            <g id="axisX" aria-hidden="true"></g>
+            <rect id="monthHighlight" class="month-highlight" x="0" y="0" width="0" height="0" aria-hidden="true"></rect>
+            <g id="marks" aria-hidden="true">
+              <g class="view-layer" data-view="bars"></g>
+              <g class="view-layer" data-view="lines"></g>
+              <g class="view-layer" data-view="share"></g>
+            </g>
+            <g id="monthHit" aria-hidden="true"></g>
+          </svg>
+          <div class="chart-tooltip" id="chartTooltip" aria-hidden="true"></div>
+        </div>
+
+        <div class="chart-footer">
+          <p class="insight" id="insight"></p>
+          <div class="chart-actions">
+            <details class="data-details" id="dataDetails">
+              <summary>查看数据表（24 行）</summary>
+              <div class="table-wrap" tabindex="0">
+                <table id="dataTable">
+                  <caption>月度记录数（只）· 2023–2024 · 虚构合成</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">年月</th>
+                      <th scope="col">涉禽</th>
+                      <th scope="col">游禽</th>
+                      <th scope="col">鸣禽</th>
+                      <th scope="col">猛禽</th>
+                      <th scope="col">合计</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <p class="sr-only" id="chartLive" role="status" aria-live="polite" aria-atomic="true"></p>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>苔湾湿地 · 候鸟的四季。数据为虚构合成，仅用于设计、实现与验收；由固定种子 <code>20250318</code> 生成，可由 <code>input/generate.py</code> 重建；不含真实调查、个人数据或第三方素材。</p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
