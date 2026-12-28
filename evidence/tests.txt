@@ -1,0 +1,4 @@
+Tested commit 23b9466095f48484270ccad265adbf0cddbd0eb8
+python -m pytest -q --disable-warnings
+...............................                                          [100%]
+31 passed in 26.84s
